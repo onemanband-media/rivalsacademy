@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://rivalsacademy.com/sitemap.xml
